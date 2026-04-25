@@ -1,0 +1,28 @@
+{
+  "examples": [
+    {
+      "id": "arg1",
+      "title": "Argumentative: Should Schools Teach Critical Thinking?",
+      "type": "argumentative",
+      "text": "Critical thinking should be a formal part of school curricula because it equips students with the skills to evaluate information, make reasoned decisions, and participate responsibly in democratic life. When young people learn to examine evidence, recognize bias, and weigh alternative viewpoints, they become less susceptible to misinformation. Integrating critical thinking across subjects encourages curiosity and a reflective attitude rather than rote memorization. Schools can teach these skills through discussion-based lessons, project work, and explicit instruction in argument structure. Ultimately, prioritizing critical thinking prepares students for complex real-world problems and lifelong learning."
+    },
+    {
+      "id": "ex1",
+      "title": "Expository: The Benefits of Urban Green Spaces",
+      "type": "expository",
+      "text": "Urban green spaces provide measurable benefits for city residents, including improved air quality, mental health support, and opportunities for recreation. Trees and vegetation filter pollutants and help regulate temperatures, reducing urban heat islands. Access to parks correlates with lower stress levels and increased physical activity, which in turn improves public health outcomes. Thoughtful planning that includes community gardens and pocket parks also boosts social cohesion by offering shared places for neighbors to meet. Investing in green infrastructure yields environmental, economic, and social returns."
+    },
+    {
+      "id": "narr1",
+      "title": "Narrative: A Day That Changed My View",
+      "type": "narrative",
+      "text": "I still remember the morning when a simple conversation altered how I thought about success. Walking through the campus, I met an older student who spoke about failure as a teacher rather than a verdict. Her stories of setbacks that led to unexpected opportunities stayed with me. That afternoon I revisited a project I had abandoned and found a new idea that improved the whole design. The experience taught me that setbacks are part of progress and that curiosity often matters more than immediate results."
+    },
+    {
+      "id": "desc1",
+      "title": "Descriptive: Morning at the Seaside",
+      "type": "descriptive",
+      "text": "The beach at dawn is a palette of soft colors: pale gold light, a cool blue sea, and the pink wash along the horizon. Small waves lap the shore with a steady rhythm while a light breeze carries the scent of salt and kelp. Early walkers leave a trail of footprints that disappear with the tide, and gulls wheel above, calling to one another. The quiet brings a clear sense of pause before the day begins."
+    }
+  ]
+}
